@@ -1,0 +1,2 @@
+# Frenchy
+An educational site.
